@@ -1,0 +1,9 @@
+[submodule "oreka"]
+	path = oreka
+	url = https://github.com/trongkhoidev/oreka-apt.git
+[submodule "oreka-evm"]
+	path = oreka-evm
+	url = https://github.com/mangekyou-labs/oreka.git
+[submodule "oreka_aptos"]
+	path = oreka_aptos
+	url = https://github.com/trongkhoidev/oreka-Aptos.git
